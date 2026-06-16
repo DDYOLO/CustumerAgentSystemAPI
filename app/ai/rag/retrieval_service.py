@@ -1,0 +1,3 @@
+﻿class RagService:
+    pass
+
