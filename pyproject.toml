@@ -1,4 +1,4 @@
-﻿[project]
+[project]
 name = "customer-support-api"
 version = "0.1.0"
 description = "AI customer support backend API and worker"

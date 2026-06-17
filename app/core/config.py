@@ -6,7 +6,8 @@ class Settings(BaseSettings):
 
     app_env: str = "development"
     api_port: int = 8000
-    frontend_origin: str = "http://localhost:5173"
+    frontend_origin: str = "http://localhost:3000"
+    cors_origins: str = "http://localhost:3000,http://127.0.0.1:3000,http://localhost:5173,http://127.0.0.1:5173"
     database_url: str = "postgresql+psycopg://postgres:postgres@localhost:5432/customer_support"
     redis_url: str = "redis://localhost:6379/0"
     jwt_secret: str = "local-jwt-secret"

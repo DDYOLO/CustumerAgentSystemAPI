@@ -13,4 +13,4 @@ def login(payload: LoginRequest) -> TokenResponse:
 
 @router.get("/me")
 def me() -> dict[str, str]:
-    return {"id": "user-1", "email": "admin@example.com", "name": "Admin"}
+    return {"id": "user-1", "email": "admin@example.com", "name": "Admin", "role": "运营主管"}
