@@ -11,3 +11,4 @@ class SopCandidate(BaseModel):
     email_count: int
     confidence: int
     reason: str
+    status: str = "observing"

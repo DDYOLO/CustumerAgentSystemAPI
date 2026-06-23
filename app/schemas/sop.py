@@ -13,3 +13,13 @@ class Sop(BaseModel):
     triggers: list[str] = []
     content: str = ""
     updated_at: str = ""
+
+
+class SopWrite(BaseModel):
+    model_config = {"alias_generator": to_camel, "populate_by_name": True}
+
+    name: str
+    category: str
+    status: str = "draft"
+    triggers: list[str] = []
+    content: str = ""
